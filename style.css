@@ -16,8 +16,28 @@ li a {
   text-decoration: none;
 }
 
-.container {
+.weekdays,
+.days {
   display: grid;
   grid-template-columns: repeat(7, 1fr);
-  gap: 1rem; 
+  gap: 1rem;
+}
+
+.day-cell {
+  cursor: pointer;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1;
+
+  transition: background-color 0.3s ease;
+}
+
+.day-cell.done {
+  background-color: lightgreen;
+}
+
+.day-cell.missed {
+  background-color: lightcoral;
 }

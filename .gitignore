@@ -12,3 +12,6 @@ Thumbs.db
 
 # Dependencies (ako ikad dodaš node_modules)
 node_modules/
+
+# Local agent guidance
+AGENTS.md
